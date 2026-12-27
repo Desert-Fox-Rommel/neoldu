@@ -45,7 +45,7 @@ neoldu --list                  # tanıdığı hataları göster
 
 ## Tanıdığı hatalar
 
-Python, Node ve npm, git ve SSH, kabuk (bash, PowerShell, cmd), Docker ve ağ. Tam liste: [neoldu/errors/](neoldu/errors).
+Python, Node ve npm, git ve SSH, kabuk (bash, PowerShell, cmd), Docker, Rust ve ağ. Tam liste: [neoldu/errors/](neoldu/errors).
 
 ## Hata eklemek
 
@@ -56,6 +56,10 @@ Her hata `neoldu/errors/` altında tek bir küçük dosya. Kod yazmana gerek yok
 `neoldu` ("what happened?") matches your output against a folder of known errors and explains them.
 The explanations are fixed text in this repo; nothing is generated when you run it.
 No network, no API key, no dependencies. Add an error by adding one JSON file.
+
+## Teşekkürler / Thanks
+
+[@THEclaudi1](https://github.com/THEclaudi1): Rust E0382 ("borrow of moved value").
 
 ## Lisans
 
