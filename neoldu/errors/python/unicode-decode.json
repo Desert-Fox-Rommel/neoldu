@@ -1,0 +1,14 @@
+{
+  "pattern": "^UnicodeDecodeError: 'utf-8' codec can't decode byte 0x[0-9a-fA-F]{2} in position [0-9]+: invalid start byte[ \\t]*$",
+  "example": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfe in position 0: invalid start byte",
+  "en": {
+    "title": "The input is not valid UTF-8",
+    "why": "Python is reading bytes as UTF-8, but found an invalid start byte. The data may use another encoding (such as Windows CP1254 or UTF-16), or it may be damaged. This error alone does not identify the encoding.",
+    "fix": "Check the file's source or its encoding marker (BOM), if present. Read it with the confirmed encoding: for example, open(path, encoding='cp1254') only for a CP1254 file, or encoding='utf-16' for UTF-16 with a BOM. Avoid errors='ignore'; it can silently discard text."
+  },
+  "tr": {
+    "title": "Girdi geçerli UTF-8 değil",
+    "why": "Python baytları UTF-8 olarak okuyor ama geçersiz bir başlangıç baytı buldu. Veri başka bir kodlamada (Windows CP1254 veya UTF-16 gibi) olabilir ya da bozulmuş olabilir. Bu hata tek başına kodlamayı göstermez.",
+    "fix": "Dosyanın kaynağını veya varsa kodlama işaretini (BOM) kontrol et. Doğruladığın kodlamayla oku: örneğin yalnızca CP1254 dosyasında open(path, encoding='cp1254'), BOM içeren UTF-16 dosyasında encoding='utf-16' kullan. errors='ignore' kullanmaktan kaçın; metin fark edilmeden kaybolabilir."
+  }
+}
