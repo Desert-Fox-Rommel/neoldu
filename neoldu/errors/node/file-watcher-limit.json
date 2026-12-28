@@ -1,0 +1,14 @@
+{
+  "pattern": "ENOSPC: System limit for number of file watchers reached",
+  "example": "Error: ENOSPC: System limit for number of file watchers reached, watch '/app/src'",
+  "en": {
+    "title": "Linux ran out of file watchers",
+    "why": "The dev server watches more files than the system allows. The disk is not full, despite ENOSPC.",
+    "fix": "Raise the limit: echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p"
+  },
+  "tr": {
+    "title": "Linux'ta dosya izleme sınırı doldu",
+    "why": "Geliştirme sunucusu sistemin izin verdiğinden fazla dosya izliyor. ENOSPC yazsa da disk dolu değil.",
+    "fix": "Sınırı yükselt: echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p"
+  }
+}

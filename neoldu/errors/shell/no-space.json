@@ -1,5 +1,5 @@
 {
-  "pattern": "(?:No space left on device|ENOSPC)",
+  "pattern": "(?:No space left on device|ENOSPC(?!: System limit for number of file watchers))",
   "example": "cp: error writing 'x': No space left on device",
   "en": {
     "title": "The disk is full",

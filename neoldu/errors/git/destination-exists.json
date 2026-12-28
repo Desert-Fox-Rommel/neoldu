@@ -1,0 +1,14 @@
+{
+  "pattern": "^fatal: destination path '(?P<name>[^']+)' already exists and is not an empty directory",
+  "example": "fatal: destination path 'repo' already exists and is not an empty directory.",
+  "en": {
+    "title": "The folder {name} already has files",
+    "why": "git clone only writes into a new or empty folder.",
+    "fix": "If it is an earlier clone, go into it and run git pull. Otherwise clone under another name: git clone URL other-name"
+  },
+  "tr": {
+    "title": "{name} klasörü zaten dolu",
+    "why": "git clone yalnızca yeni ya da boş bir klasöre yazar.",
+    "fix": "Daha önce klonladıysan içine girip git pull çalıştır. Değilse başka adla klonla: git clone URL baska-ad"
+  }
+}

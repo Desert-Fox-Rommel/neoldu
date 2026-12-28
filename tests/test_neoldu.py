@@ -81,6 +81,7 @@ class RealOutputTests(unittest.TestCase):
             "    + FullyQualifiedErrorId : UnauthorizedAccess": "shell/powershell-scripts-disabled",
             "failed to connect to the docker API at unix:///var/run/docker.sock": "docker/daemon-not-running",
             "remote: Support for password authentication was removed on August 13, 2021.": "git/auth-failed",
+            "Error: ENOSPC: System limit for number of file watchers reached, watch x": "node/file-watcher-limit",
         }
         for text, expected in cases.items():
             with self.subTest(expected):

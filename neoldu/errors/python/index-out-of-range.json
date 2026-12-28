@@ -1,0 +1,14 @@
+{
+  "pattern": "^IndexError: (?P<kind>list|tuple|string) index out of range",
+  "example": "IndexError: list index out of range",
+  "en": {
+    "title": "The {kind} has no item at that position",
+    "why": "The index is past the end. Positions start at 0, so the last one is len(x) - 1.",
+    "fix": "Print len() and the index just before the failing line. An empty list has no item 0 either."
+  },
+  "tr": {
+    "title": "İstenen sırada eleman yok ({kind})",
+    "why": "İndis sonu aşıyor. Sayma 0'dan başlar, son eleman len(x) - 1'dedir.",
+    "fix": "Hata veren satırdan hemen önce len() ve indisi yazdır. Boş listede 0. eleman da yoktur."
+  }
+}

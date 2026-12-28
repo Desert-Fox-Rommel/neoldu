@@ -1,0 +1,14 @@
+{
+  "pattern": "^TypeError: (?P<name>[\\w.<>]+)\\(\\) missing \\d+ required (?:positional|keyword-only) arguments?: (?P<args>.+)$",
+  "example": "TypeError: greet() missing 1 required positional argument: 'name'",
+  "en": {
+    "title": "{name}() was called without {args}",
+    "why": "The function needs that argument and the call did not give it. For a method, calling it on the class instead of an object causes this too.",
+    "fix": "Pass the argument, or give it a default in the def. If it is 'self', create the object first: Thing().method()."
+  },
+  "tr": {
+    "title": "{name}() eksik argümanla çağrıldı: {args}",
+    "why": "Fonksiyon bu argümanı istiyor, çağrıda yok. Metodu nesne yerine sınıf üzerinden çağırmak da buna yol açar.",
+    "fix": "Argümanı ver ya da def satırında varsayılan değer tanımla. Eksik olan 'self' ise önce nesneyi oluştur: Thing().method()."
+  }
+}

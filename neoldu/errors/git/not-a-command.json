@@ -1,0 +1,14 @@
+{
+  "pattern": "^git: '(?P<name>[^']+)' is not a git command",
+  "example": "git: 'comit' is not a git command. See 'git --help'.",
+  "en": {
+    "title": "git has no command called {name}",
+    "why": "It is usually a typo. git often prints the closest real command below the message.",
+    "fix": "Check the spelling, or see git help -a."
+  },
+  "tr": {
+    "title": "git'te {name} diye bir komut yok",
+    "why": "Çoğunlukla yazım hatasıdır. git altında en yakın gerçek komutu da yazar.",
+    "fix": "Yazımı kontrol et ya da git help -a ile bak."
+  }
+}

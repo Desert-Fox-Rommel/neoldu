@@ -1,0 +1,14 @@
+{
+  "pattern": "^ValueError: invalid literal for int\\(\\) with base \\d+: (?P<value>.+)$",
+  "example": "ValueError: invalid literal for int() with base 10: '3.5'",
+  "en": {
+    "title": "{value} is not a whole number",
+    "why": "int() was given text that is not a plain whole number: empty, with a decimal point, a comma or letters.",
+    "fix": "Check the input first. For decimals use float(), and replace a decimal comma with a point."
+  },
+  "tr": {
+    "title": "{value} tam sayı değil",
+    "why": "int() fonksiyonuna düz tam sayı olmayan bir metin verildi: boş, noktalı, virgüllü ya da harfli.",
+    "fix": "Girdiyi önce kontrol et. Ondalık için float() kullan, ondalık virgülü noktaya çevir."
+  }
+}
