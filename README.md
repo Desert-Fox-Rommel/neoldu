@@ -59,7 +59,7 @@ No network, no API key, no dependencies. Add an error by adding one JSON file.
 
 ## Teşekkürler / Thanks
 
-[@THEclaudi1](https://github.com/THEclaudi1): Rust E0382 ("borrow of moved value").
+[@THEclaudi1](https://github.com/THEclaudi1): Rust E0382 ("borrow of moved value"), Python UnicodeDecodeError.
 
 ## Lisans
 

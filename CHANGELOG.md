@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Explains Python's UTF-8 `UnicodeDecodeError` (thanks @THEclaudi1).
 - Explains Rust's E0382 "borrow of moved value" (thanks @THEclaudi1).
 - Recognises zsh, PowerShell and Turkish cmd "command not found", git sign-in failures, ES module and newer Docker messages.
 - Ctrl+C on a running command no longer prints a traceback; prompts and progress bars show at once.
