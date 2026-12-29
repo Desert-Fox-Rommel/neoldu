@@ -1,0 +1,14 @@
+{
+  "pattern": "error: Microsoft Visual C\\+\\+ (?P<version>[\\d.]+) or greater is required",
+  "example": "error: Microsoft Visual C++ 14.0 or greater is required.",
+  "en": {
+    "title": "pip needs the Microsoft C++ compiler to build this package",
+    "why": "pip found no ready-made file of this package for your Python version, so it tries to compile it. That needs Visual C++ {version} or newer.",
+    "fix": "Install Microsoft C++ Build Tools with \"Desktop development with C++\" ticked, or use a Python version the package has a ready-made file for."
+  },
+  "tr": {
+    "title": "pip bu paketi derlemek için Microsoft C++ derleyicisini istiyor",
+    "why": "pip bu paketin senin Python sürümün için hazır dosyasını bulamadı, o yüzden derlemeye çalışıyor. Bunun için Visual C++ {version} veya üstü gerekiyor.",
+    "fix": "Microsoft C++ Build Tools'u \"Desktop development with C++\" seçili olarak kur ya da paketin hazır dosyası olan bir Python sürümü kullan."
+  }
+}
