@@ -1,0 +1,14 @@
+{
+  "pattern": "fatal: detected dubious ownership in repository at '(?P<path>[^']+)'",
+  "example": "fatal: detected dubious ownership in repository at 'C:/work/app'",
+  "en": {
+    "title": "git does not trust the folder {path}",
+    "why": "The folder belongs to another user account. A repository can make git run commands, so git stops here to be safe.",
+    "fix": "If you trust this repository, run: git config --global --add safe.directory \"{path}\""
+  },
+  "tr": {
+    "title": "git {path} klasörüne güvenmiyor",
+    "why": "Klasör başka bir kullanıcı hesabına ait. Bir depo git'e komut çalıştırabildiği için git güvenlik amacıyla burada duruyor.",
+    "fix": "Bu depoya güveniyorsan şunu çalıştır: git config --global --add safe.directory \"{path}\""
+  }
+}
