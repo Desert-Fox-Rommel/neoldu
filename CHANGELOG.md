@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- git's dubious ownership error and pip's missing Visual C++ error, by @Desert-Fox-Rommel.
 - Six more common errors: IndexError, int() ValueError, missing argument, Linux file watcher limit, clone into a full folder, mistyped git command.
 - Explains Python's UTF-8 `UnicodeDecodeError` (thanks @THEclaudi1).
 - Explains Rust's E0382 "borrow of moved value" (thanks @THEclaudi1).

@@ -61,6 +61,8 @@ No network, no API key, no dependencies. Add an error by adding one JSON file.
 
 [@THEclaudi1](https://github.com/THEclaudi1): Rust E0382 ("borrow of moved value"), Python UnicodeDecodeError.
 
+[@Desert-Fox-Rommel](https://github.com/Desert-Fox-Rommel): git "dubious ownership", pip "Microsoft Visual C++ required".
+
 ## Lisans
 
 [MIT](LICENSE)
